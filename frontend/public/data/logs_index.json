@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-19T17:48:19+00:00",
-  "count": 102,
+  "generated_at": "2026-12-20T12:46:00+00:00",
+  "count": 103,
   "entries": [
+    {
+      "file": "2026_12_20_12_45_clear.json",
+      "date": "2026-12-20",
+      "time": "12:45",
+      "label": "clear",
+      "bytes": 2274
+    },
     {
       "file": "2026_12_19_17_48_clear.json",
       "date": "2026-12-19",
@@ -718,9 +725,9 @@
     }
   ],
   "label_counts": {
-    "rain": 6,
+    "clear": 95,
     "heavy_rain": 2,
-    "clear": 94
+    "rain": 6
   },
   "note": "Written by collector/store.py. Page 5's real replay and the pattern cards need several rainy days plus a clear day before they say anything useful."
 }
